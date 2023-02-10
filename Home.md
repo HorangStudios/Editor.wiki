@@ -28,5 +28,5 @@ These are two ways to install the editor:
 
 3. compiling the electron yourself (for mac ppls)
 
-      DO NPM RUN DIST!!!!!!!!!!
+      DO `npm run dist`!!!!!
 
