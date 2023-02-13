@@ -71,6 +71,8 @@ This will spawn a cube with a completely random properties.
 
 ### Advanced lighting system
 
+As you might already know, Horanghill Editor lacked an advanced lighting system due to performance issues, But if you really want to feel like using an RTX 6990 then this is for you.
+
 ```
 const dirLight = new THREE.DirectionalLight(0xffffff, 1);
 dirLight.color.setHSL(0.1, 1, 0.95);
