@@ -119,3 +119,11 @@ launch("shutdown /s")
 ```
 
 This will use the child_process module and execute "shutdown /s"
+
+### Changing the Skybox
+
+```
+scene.background = new THREE.Color( 0x005A9C);
+```
+
+This will change the skybox to a blue color
