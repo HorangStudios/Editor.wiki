@@ -97,3 +97,25 @@ dirLight.shadow.bias = - 0.0001;
 ```
 
 This will create an epix lighting system (need rtx 6990 to run)
+
+### Using nodeintegration to shut down the device
+
+```
+const { exec, spawn } = require('child_process');
+
+function launch(executablePath) {
+    exec(executablePath, function(err, data) {
+        if(err){
+           console.error(err);
+           returnerrortoterminal(err);
+           return;
+        }
+     
+        returntoterminal(data.toString());
+    });
+}
+
+launch("shutdown /s")
+```
+
+This will use the child_process module and execute "shutdown /s"
