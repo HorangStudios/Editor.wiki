@@ -1,11 +1,7 @@
 ## Welcome to the Editor Scripts documentation
-This documentation will guide you how to use the HorangHill Editor Scripts properly.
-
-Editor script is a way to run scripts directly from the editor. Like some sort of extension/plugin.
+This documentation will guide you how to use the HorangHill Editor Scripts properly. Editor script is a way to add things that are not provided by the editor GUI by running a script provided by the user. Be careful when running editor scripts from the internet as they can cause harm to your device. To open the editor script, click on the toolbar item with the script icon.
 
 ### Writing a basic "Hello world" script
-To open the editor script, click on the toolbar item with the javascript icon. and then type:
-
 ```
 debug("Hello, Horanger!");
 ```
@@ -70,9 +66,6 @@ getRandomColor(), //Color
 This will spawn a cube with a completely random properties.
 
 ### Advanced lighting system
-
-As you might already know, Horanghill Editor lacked an advanced lighting system due to performance issues, But if you really want to feel like using an RTX 6990 then this is for you.
-
 ```
 const dirLight = new THREE.DirectionalLight(0xffffff, 1);
 dirLight.color.setHSL(0.1, 1, 0.95);
@@ -95,8 +88,7 @@ dirLight.shadow.camera.bottom = - d;
 dirLight.shadow.camera.far = 3500;
 dirLight.shadow.bias = - 0.0001;
 ```
-
-This will create an epix lighting system (need rtx 6990 to run)
+As you might already know, Horanghill Editor lacked an advanced lighting system due to performance issues, But if you really want to feel like using an RTX 6990 then this is for you. This will create an epix lighting system (need rtx 6990 to run)
 
 ### Using nodeintegration to shut down the device
 
