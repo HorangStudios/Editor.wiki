@@ -1,8 +1,8 @@
-
 # Welcome to the Editor Scripts documentation
 This documentation will guide you how to use the HorangHill Editor Scripts properly. Editor script is a way to add things that are not provided by the editor GUI by running a script provided by the user. Be careful when running editor scripts from the internet as they can cause harm to your device. To open the editor script, click on the toolbar item with the script icon.
 
 ## Writing a basic "Hello world" script
+### Debugging your game
 ```
 debug("Hello, world!");
 ```
@@ -115,6 +115,7 @@ color
 ```
 This will randomly generete a terrain using ImprovedNoise and put it in the scene
 ## Changing the scene's looks
+### Advanced Lighting
 ```
 const dirLight = new THREE.DirectionalLight(0xffffff, 1);
 dirLight.color.setHSL(0.1, 1, 0.95);
